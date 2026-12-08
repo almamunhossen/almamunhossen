@@ -33,6 +33,7 @@ I am any time very happy because my country name is Bangladesh. I am an Emotiona
 <img src='./images/Others/diviBilder.svg' alt='DIVI Bilder' height='30'>
 <img src='./images/Others/elementor.svg' alt='Elementor' height='30'>
 <img src='./images/Others/visualComposer.svg' alt='Visual Composer' height='30'>
+<img src='./images/Salla.svg' alt='Salla' height='30'>
 <br/>
 
 ## 🤙🏼 Get in Touch
